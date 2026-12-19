@@ -11,4 +11,7 @@ programmé : S01 à S52, Noël, Nouvel An et « Derniers flocons » (premier hiv
   voiles, poussière d'étoiles), prise pendant l'animation ;
 - `index.json` : date, période affichée, nom et dessin de chaque capture.
 
+Prises sur `main` à `0dea57bc` (PR #1358) : un nom trop long pour tenir avec ses dates
+garde son nom entier, et les dates s'effacent (« Lune d'Halloween », « Derniers flocons »…).
+
 Source : `Anuponk/project-menlu`, ticket #1353.
