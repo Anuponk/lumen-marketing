@@ -1,0 +1,11 @@
+# Metricool — guide opératoire
+
+Accès : https://app.metricool.com/ ou connecteur Metricool. Appeler getBrandSettings et sélectionner exactement « LUMEN - Jeu de logique ». Le 30/12/2026, Facebook, Instagram, TikTok sont apparus connectés (pas de LinkedIn ou YouTube constaté); timezone Europe/Paris. Les identifiants de compte restent dans le connecteur, pas dans un repo public. Lecture du calendrier 30/12–06/01 réussie; un résultat vide ne prouve pas l'absence de planning dans un autre profil. Revalider avant action. Aucune publication test ni vérification d'écriture réalisée.
+
+1. getScheduledPosts(brandId, fromDate, toDate, timezone) : créneaux existants, uniquement programmés non publiés potentiellement. Lire les médias et textes pour dédupliquer réseau/date/campagne. Préserver les lots éditoriaux existants et le défi Facebook 08h Paris.
+2. getBestTimeToPostByNetwork : repérer créneau par plateforme (ne pas écraser un rendez-vous récurrent). getAnalyticsAvailableMetrics puis getAnalyticsDataByMetrics : métriques réellement disponibles, même fenêtre et plateforme. Les vues ne sont pas des installs.
+3. Préparer texte spécifique réseau, média approuvé accessible, CTA, date/heure et campagne /go/. Sur IG/TikTok utiliser lien en bio si légende non cliquable. Ne pas envoyer de média confidentiel à un hébergeur public. Les exports natifs CSV sont Facebook uniquement, 102 colonnes historiques, UTF-8 BOM, AAAA-MM-JJ / HH:MM:SS. Comparer au modèle courant et joindre JPEG daté approuvé si URL vide; éviter import double.
+4. Après autorisation propriétaire uniquement : choisir revue ou programmation, vérifier quota et autoPublish sans souscrire, utiliser createScheduledPostForReview / createScheduledPost selon workflow disponible; vérifier planner et réponse. En cas de timeout, lire le calendrier avant toute relance. Ne jamais modifier, supprimer ou reprogrammer un contenu existant sans autorisation.
+5. En cas d'accès expiré : demander la reconnexion du bon compte via les paramètres et le lien getConnectionsUrl. Ne jamais demander de secret.
+
+Mode initial préparation/lecture seule. Référence [documentation native](https://github.com/Anuponk/project-menlu/blob/main/docs/marketing/ACQUISITION_ORGANIQUE.md).

@@ -1,0 +1,3 @@
+# Identité et contrôle des promesses
+
+Nom LUMEN – Star Puzzle. Ciel, étoiles, constellations, Gardien, logique déductive; utiliser couleurs, icône et grilles réelles du jeu. Sans publicité, sans abonnement; distinguer jeu gratuit et achats facultatifs/Premium. Vérifier le chiffre de grilles gratuites dans le produit actuel avant toute publication (ne pas reprendre anciens «100» ou «10 000» sans contrôle). Pas de faux témoignage, score, avis ou interface; pas de copies d'assets concurrents. Montrer grille entièrement visible et accroches courtes. FR/EN/ES prouvées pour Studio, DE/PT pour adaptation éditoriale. N'utiliser musique que si droits acquis ou sans musique. Vérifier licences dans assets/LICENSES.md.
