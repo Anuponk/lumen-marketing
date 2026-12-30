@@ -1,0 +1,67 @@
+{
+  "status": "draft_pending_owner_approval",
+  "as_of": "2026-12-30",
+  "package": "com.nopuna.lumen",
+  "expected_game_release": "2026-12-31T05:05:00+01:00",
+  "publication_authorized": false,
+  "agent_delivery_completed": false,
+  "listings": {
+    "de-DE": {
+      "target_country": "DE",
+      "title": "LUMEN – Logikrätsel",
+      "short_description": "Löse Sternrätsel, entdecke Sternbilder und meistere die Tages-Challenge",
+      "full_description": "Ein Himmel voller Logikrätsel: Platziere die Wächter, löse jedes Gitter durch logisches Denken und bring die Sternbilder zum Leuchten. LUMEN verbindet knifflige Sternrätsel mit einer Reise durch den Sternenhimmel.\n\nEinfache Regeln, spannende Rätsel\nIn jede Zeile, jede Spalte und jedes farbige Gebiet gehört genau ein Wächter. Zwei Wächter dürfen sich nie berühren, auch nicht diagonal. Beobachte das Gitter und leite Schritt für Schritt die richtigen Positionen ab.\n\nDein Weg durch die Sternbilder\n• Lerne die Regeln mit einem interaktiven Tutorial.\n• Entdecke Quests, Sternbilder und Abenteuer in deinem Tempo.\n• Nutze Tipps und Hilfen, wenn du nicht weiterkommst.\n• Sammle Abzeichen und verbessere deine persönlichen Bestzeiten.\n• Stelle dich der Tages-Challenge und vergleiche deine Ergebnisse in den Ranglisten.\n• Fordere Freunde zu Duellen heraus.\n\nDu brauchst keine Astronomiekenntnisse. Im Mittelpunkt stehen Logik, Beobachtung und die Freude an jedem gelösten Rätsel.\n\nKostenloser Einstieg und optionale Käufe\nLUMEN ist kostenlos spielbar und enthält keine Werbung. Weitere Abenteuer kannst du durch die erforderlichen Meisterschaftsabzeichen freischalten. Optional gibt es LUMEN Premium als einmaligen Kauf ohne Abo. Premium öffnet alle derzeit verfügbaren Abenteuer und hebt die täglichen Questlimits auf. Dazu kommen erweiterte Statistiken, vergangene Tages-Challenges zum Üben und das Erstellen privater Kreise.\n\nIm kostenlosen Spiel gelten ab dem vierten Sternbild täglich 15 Versuche in noch nicht gelösten Quests und 5 Wiederholungen bereits gelöster Quests. Diese Limits gelten dann auch für frühere Sternbilder. Eine laufende Partie kannst du fortsetzen. Tages-Challenge, Duelle und Tutorial zählen nicht zu diesen Limits.\n\nDie Wartezeit von 15 Minuten zwischen Versuchen derselben Quest gilt auch mit Premium. Den Preis in deiner Landeswährung siehst du vor dem Kauf. Ein LUMEN-Konto ist für Käufe erforderlich; Käufe lassen sich mit dem ursprünglichen Konto wiederherstellen.\n\nSprache\nDie Spieloberfläche ist auf Deutsch verfügbar. Namen und Geschichten der Sternbilder, Kontomails, Benachrichtigungen und Rechtstexte bleiben auf Englisch. Einige verlinkte Webseiten sind auf Französisch.",
+      "internal_keyword_notes": [
+        "Logikrätsel",
+        "Sternrätsel",
+        "Denkspiel",
+        "Sternbilder",
+        "Tages-Challenge"
+      ],
+      "short_description_variant_b_not_for_initial_import": "Ein Denkspiel unter Sternen mit klaren Regeln und täglichen Herausforderungen",
+      "character_counts": {
+        "title": 19,
+        "short_description": 71,
+        "full_description": 2208
+      }
+    },
+    "it-IT": {
+      "target_country": "IT",
+      "title": "LUMEN – Puzzle di logica",
+      "short_description": "Risolvi griglie di logica, illumina costellazioni e affronta la sfida del giorno",
+      "full_description": "Un cielo di puzzle di logica ti aspetta. Posiziona i Guardiani, risolvi ogni griglia con la deduzione e illumina le costellazioni. LUMEN unisce il piacere dei rompicapi a un viaggio tra le stelle.\n\nRegole semplici, enigmi da scoprire\nOgni riga, ogni colonna e ogni territorio colorato deve contenere un solo Guardiano. Due Guardiani non possono mai toccarsi, nemmeno in diagonale. Osserva la griglia e deduci le posizioni corrette, un passo alla volta.\n\nIl tuo viaggio tra le costellazioni\n• Impara le regole con un tutorial interattivo.\n• Esplora missioni, costellazioni e avventure al tuo ritmo.\n• Usa indizi e aiuti quando ti servono.\n• Ottieni distintivi e migliora i tuoi record personali.\n• Affronta la sfida del giorno e confronta i risultati nelle classifiche.\n• Metti alla prova i tuoi amici con i duelli.\n\nNon servono conoscenze di astronomia. Contano la logica, l'osservazione e la soddisfazione di risolvere ogni rompicapo.\n\nAccesso gratuito e acquisti facoltativi\nPuoi giocare a LUMEN gratuitamente e senza pubblicità. Le avventure successive si possono sbloccare ottenendo i distintivi di maestria richiesti. LUMEN Premium è facoltativo: un acquisto unico, senza abbonamento, che apre tutte le avventure attualmente disponibili ed elimina i limiti giornalieri delle missioni. Include anche statistiche avanzate, sfide giornaliere passate da rigiocare per allenarti e la possibilità di creare cerchie private.\n\nNel gioco gratuito, dalla quarta costellazione hai ogni giorno 15 tentativi nelle missioni non ancora risolte e 5 ripetizioni delle missioni già risolte. Da quel momento i limiti valgono anche per le costellazioni precedenti. Puoi continuare una partita già iniziata. Sfida del giorno, duelli e tutorial non rientrano in questi limiti.\n\nL'attesa di 15 minuti tra i tentativi sulla stessa missione resta anche con Premium. Il prezzo nella tua valuta è indicato prima dell'acquisto. Per acquistare serve un account LUMEN; puoi ripristinare gli acquisti con l'account originale.\n\nLingua\nL'interfaccia di gioco è disponibile in italiano. Nomi e racconti delle costellazioni, email dell'account, notifiche e testi legali restano in inglese. Alcune pagine web collegate sono in francese.",
+      "internal_keyword_notes": [
+        "puzzle di logica",
+        "rompicapo",
+        "enigmi",
+        "costellazioni",
+        "sfida del giorno"
+      ],
+      "short_description_variant_b_not_for_initial_import": "Un rompicapo tra le stelle, con regole semplici e una sfida diversa ogni giorno",
+      "character_counts": {
+        "title": 24,
+        "short_description": 80,
+        "full_description": 2205
+      }
+    },
+    "pt-BR": {
+      "target_country": "BR",
+      "title": "LUMEN – Jogo de lógica",
+      "short_description": "Resolva quebra-cabeças de lógica, ilumine constelações e vença o desafio do dia",
+      "full_description": "Um céu de quebra-cabeças de lógica espera por você. Posicione os Guardiões, resolva cada tabuleiro usando o raciocínio e ilumine as constelações. LUMEN combina desafios de dedução com uma jornada pelas estrelas.\n\nRegras simples, desafios envolventes\nCada linha, cada coluna e cada território colorido deve ter exatamente um Guardião. Dois Guardiões nunca podem se tocar, nem mesmo na diagonal. Observe o tabuleiro e descubra as posições corretas, passo a passo.\n\nSua jornada pelas constelações\n• Aprenda as regras com um tutorial interativo.\n• Explore missões, constelações e aventuras no seu ritmo.\n• Use dicas e ajudas quando precisar.\n• Conquiste emblemas e melhore seus recordes pessoais.\n• Encare o desafio do dia e compare seus resultados no ranking.\n• Desafie seus amigos em duelos.\n\nVocê não precisa conhecer astronomia. O que conta é a lógica, a observação e a satisfação de resolver cada quebra-cabeça.\n\nAcesso gratuito e compras opcionais\nVocê pode jogar LUMEN gratuitamente e sem anúncios. As próximas aventuras podem ser desbloqueadas ao conquistar os emblemas de maestria exigidos. LUMEN Premium é opcional: uma compra única, sem assinatura, que libera todas as aventuras disponíveis atualmente e remove os limites diários das missões. Também inclui estatísticas avançadas, desafios diários anteriores para treinar e a criação de círculos privados.\n\nNo jogo gratuito, a partir da quarta constelação, você tem por dia 15 tentativas em missões ainda não resolvidas e 5 repetições de missões já resolvidas. A partir desse momento, os limites também valem para as constelações anteriores. Uma partida em andamento pode ser retomada. O desafio do dia, os duelos e o tutorial ficam fora desses limites.\n\nO intervalo de 15 minutos entre tentativas na mesma missão continua valendo com Premium. O preço na sua moeda aparece antes da compra. É preciso ter uma conta LUMEN para comprar; as compras podem ser restauradas com a conta original.\n\nIdioma\nA interface do jogo está disponível em português do Brasil. Nomes e histórias das constelações, emails da conta, notificações e textos legais continuam em inglês. Algumas páginas vinculadas estão em francês.",
+      "internal_keyword_notes": [
+        "jogo de lógica",
+        "quebra-cabeças",
+        "raciocínio",
+        "constelações",
+        "desafio do dia"
+      ],
+      "short_description_variant_b_not_for_initial_import": "Um quebra-cabeça entre as estrelas, com regras simples e desafios todos os dias",
+      "character_counts": {
+        "title": 22,
+        "short_description": 79,
+        "full_description": 2161
+      }
+    }
+  }
+}

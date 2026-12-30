@@ -1,0 +1,16 @@
+﻿locale,ordre,statut,accroche,sous_texte_facultatif,texte_alternatif
+de-DE,1,sujet existant a recapturer,Platziere die Wächter,"Ein Wächter je Zeile, Spalte und Gebiet","Gitter mit farbigen Gebieten und Wächtern; je ein Wächter pro Zeile, Spalte und Gebiet."
+de-DE,2,sujet existant a recapturer,Entdecke die Sternbilder,Jede gelöste Quest lässt deinen Himmel leuchten,Mein Himmel mit Sternbildern und dem Fortschritt durch die Abenteuer.
+de-DE,3,sujet existant a recapturer,Deine Tages-Challenge,Löse das Rätsel und vergleiche dein Ergebnis,Tages-Challenge mit dem heutigen Rätsel und der zugehörigen Rangliste.
+de-DE,4,ajout propose a valider,Ein Tipp für den nächsten Schritt,"Nutze Hilfe, wenn du nicht weiterkommst",Ein Tipp im geöffneten Rätsel unterstützt den nächsten Lösungsschritt.
+de-DE,5,ajout propose a valider,Fordere Freunde heraus,"Ein Rätsel, zwei Ergebnisse",Freundesduell mit dem Rätsel und den Ergebnissen der Teilnehmenden.
+it-IT,1,sujet existant a recapturer,Posiziona i Guardiani,"Uno per riga, colonna e territorio","Griglia con territori colorati e Guardiani: uno per riga, colonna e territorio."
+it-IT,2,sujet existant a recapturer,Illumina le costellazioni,Ogni missione risolta accende il tuo cielo,Il mio cielo con le costellazioni e i progressi nelle avventure.
+it-IT,3,sujet existant a recapturer,La tua sfida del giorno,Risolvi la griglia e confronta il risultato,Sfida del giorno con la griglia odierna e la relativa classifica.
+it-IT,4,ajout propose a valider,Un indizio per proseguire,Un aiuto quando ne hai bisogno,Un indizio nella griglia aperta aiuta a trovare il passo successivo.
+it-IT,5,ajout propose a valider,Sfida i tuoi amici,"Una griglia, due risultati",Duello tra amici con la griglia e i risultati dei partecipanti.
+pt-BR,1,sujet existant a recapturer,Posicione os Guardiões,"Um por linha, coluna e território","Tabuleiro com territórios coloridos e Guardiões: um por linha, coluna e território."
+pt-BR,2,sujet existant a recapturer,Ilumine as constelações,Cada missão resolvida faz seu céu brilhar,Meu céu com as constelações e o progresso nas aventuras.
+pt-BR,3,sujet existant a recapturer,Seu desafio do dia,Resolva o tabuleiro e compare seu resultado,Desafio do dia com o tabuleiro de hoje e o ranking correspondente.
+pt-BR,4,ajout propose a valider,Uma dica para continuar,Ajuda quando você precisar,Uma dica no tabuleiro aberto ajuda a encontrar o próximo passo.
+pt-BR,5,ajout propose a valider,Desafie seus amigos,"Um tabuleiro, dois resultados",Duelo entre amigos com o tabuleiro e os resultados dos participantes.
