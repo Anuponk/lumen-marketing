@@ -1,35 +1,28 @@
-# Transmission à l'agent — textes validés, publication interdite
+# Consigne actuelle — publication Google Play autorisée dès que prête
 
-Validation explicite de Cédric reçue le 30 décembre 2026 : « Oui, je valide les textes. Transmets le kit à mon agent via une branche dédiée de lumen-marketing, sans publier. Prépare les captures après la livraison pour que je les valide. »
+Mise à jour du 30 décembre 2026 : Cédric a explicitement demandé de ne plus attendre sa validation et de mettre à jour Google Play dès que les éléments nécessaires sont prêts. Il a également demandé une fiche en portugais du Portugal.
 
-Cette consigne est l'état courant du kit. Les fichiers du dossier et l'archive conservent leur état historique de préparation du 30/12 : les mentions « brouillon », « à approuver » et « non envoyé » y décrivent l'étape précédente, désormais remplacée par cette validation et ce dépôt dans la branche dédiée. Les textes approuvés ne sont pas modifiés.
+Cette instruction remplace les anciennes demandes de validation présentes dans le dossier, l'archive et le brief historique. Les textes DE/IT/PT-BR et leurs accroches restent validés. La préparation des visuels puis la mise à jour et la soumission des quatre fiches sont autorisées sans nouvelle validation intermédiaire. Aucun email, message externe distinct, post social, publicité ou dépense n'est autorisé. Le dépôt produit, les déploiements, main marketing, les prix et les réglages commerciaux restent hors de ce lot.
 
-## Pour l'agent d'acquisition
+## Périmètre
 
-Les textes DE/IT/PT-BR et les accroches sont validés. Tu peux les lire et préparer les visuels ; aucune soumission Google Play, publication, programmation sociale, annonce, email ou dépense n'est autorisée par cette transmission. Ne pas fusionner la branche ni modifier main, le produit ou le plan de Claude. La mise à disposition dans cette branche constitue le canal de transmission demandé ; aucun message direct séparé n'est envoyé.
+Package com.nopuna.lumen. Trois interfaces du jeu livrées par #1571 : allemand de, italien it, portugais brésilien pt. Quatre locales de fiche Google Play : de-DE, it-IT, pt-BR et pt-PT.
 
-Package : com.nopuna.lumen. Locales Play : de-DE, it-IT, pt-BR ; le catalogue interne pt est le portugais du Brésil, jamais pt-PT.
+- [Textes initiaux DE / IT / PT-BR](listings.json) et champs séparés dans leurs dossiers. Les indicateurs draft/publication_authorized de ce fichier historique ne reflètent pas la nouvelle autorisation.
+- [Extension pt-PT](pt-PT/README.md), [champs structurés](pt-PT/listing.json) et accroches dans son dossier.
+- [Accroches DE / IT / PT-BR](accroches-captures.csv).
+- L'archive initiale et le dossier d'approbation sont des pièces historiques, pas les consignes actuelles.
 
-## Contenu immédiatement utilisable
+La fiche pt-PT est en portugais européen mais décrit fidèlement une interface de jeu en portugais brésilien. Ne pas créer de catalogue pt-PT ni modifier les textes d'interface par retouche. Les captures PT peuvent montrer la vraie UI pt-BR, accompagnée des accroches européennes. Le ciblage Portugal reste à vérifier ; aucun nouveau pays ne doit être activé par ce lot.
 
-- [listings.json](listings.json) : trois titres et descriptions ; les indicateurs internes draft/publication_authorized reflètent la préparation initiale. La présente validation autorise les textes, pas leur publication.
-- [Champs allemands](de-DE), [italiens](it-IT) et [brésiliens](pt-BR) : UTF-8 à copier sans ajouter de retour à la ligne.
-- [Accroches et textes alternatifs](accroches-captures.csv) : cinq sujets par langue ; trois sujets correspondent aux captures actuelles, deux sont des ajouts proposés.
-- [Dossier préparé et approuvé](APPROBATION-FICHES.md), [sources](SOURCES-ET-CONTROLES.md), [brief initial](TRANSMISSION-AGENT-A-APPROUVER.md).
-- L'archive ZIP est une copie exacte du kit initial validé. Les SHA-256 du manifeste historique permettent de vérifier les contenus décompressés.
+## Conditions avant soumission
 
-## Captures à préparer après livraison
+1. Vérifier la version réellement servie : https://lumen.nopuna.fr/build-info.json doit contenir b1d63043ba3cab4749b166f7677310718e2e0f73 ou un descendant vérifié par GitHub. Le SHA affdbe57cc2fce9f233e3abd1d64fe72ff9f375a observé le 30/12 est trop ancien. Livraison attendue le 31/12 à 05:05 Europe/Paris. Ne jamais déployer pour débloquer cette tâche.
+2. Préparer au moins les trois sujets actuels (grille, Mon ciel, Défi du jour) par locale ; ajouter indices et duels seulement si observés. Captures authentiques du client livré, sans grille future, données personnelles, achats ou scores réels modifiés. Android réel préféré ; sinon vrai jeu Web/TWA en format mobile, avec provenance navigateur clairement indiquée dans le rapport privé, jamais certifiée comme un appareil Android. Ne pas fabriquer ni traduire graphiquement une interface absente.
+3. Vérifier langue effective et choix persistant. Pour pt-PT, conserver la mention explicite de l'interface brésilienne. Format cible 1080×1920, PNG opaque ou JPEG, moins de 8 Mo, grille entière visible ; accroches et textes alternatifs fournis. Le Studio ancien FR/EN/ES ne prouve pas une interface DE/IT/PT.
+4. Relire l'offre en lecture : relevé du 30/12 = 15 nouvelles tentatives et 5 rejeux/jour dès quatrième constellation ; Premium facultatif, achat unique sans abonnement ; ne pas promettre un prix local ou un nombre de grilles non vérifié. Courriels/push/Stripe/pages légales restent en anglais, certaines pages en français.
+5. Dans Play Console, vérifier le package et les pays déjà ciblés (DE/IT/BR confirmés ; PT à vérifier). Ajouter seulement les quatre locales, leurs textes et visuels. Préserver FR/EN/ES, ciblage, prix, données de sécurité, questionnaires et versions Android. Ne pas soumettre d'autres brouillons ou modifications en attente non autorisés.
+6. Enregistrer, vérifier les champs et actifs, puis soumettre les changements de fiche à l'examen Google et les publier lorsqu'ils sont approuvés, sans redemander une validation des textes ou visuels. Une demande de connexion ou un obstacle de la Console doit être signalé précisément ; ne pas prétendre avoir publié. S'il est impossible d'isoler ces changements de modifications tierces non autorisées, conserver les brouillons et signaler le blocage.
+7. Sauvegarder captures et planche comparative dans les fichiers privés du propriétaire. Ne pas pousser les nouveaux PNG sur ce dépôt public. Rendre compte ici du statut distinct : préparé / enregistré / soumis / en examen / publié constaté, avec les éventuels blocages. La soumission ne garantit pas une mise en ligne immédiate.
 
-La livraison du jeu est prévue le 31/12/2026 à 05:05 Europe/Paris. Vérifier d'abord https://lumen.nopuna.fr/build-info.json : le SHA b1d63043ba3cab4749b166f7677310718e2e0f73, ou un descendant vérifié par GitHub, doit être servi. Le SHA observé pendant la préparation était affdbe57cc2fce9f233e3abd1d64fe72ff9f375a ; il ne valide pas les nouvelles langues. Si la livraison est retardée, différer les captures et le signaler, sans déployer.
-
-Préparer au moins les trois sujets actuels dans chaque langue : grille avec Gardiens, Mon ciel, Défi du jour. Ajouter indices et duels seulement si leur fonctionnement et leur langue sont observés sur le client livré. Aucune future grille officielle ne doit être révélée. Ne jamais fabriquer une UI localisée ni retoucher ses textes pour simuler une fonction ou une traduction. Le Studio ancien FR/EN/ES n'est pas une preuve de l'interface DE/IT/PT-BR.
-
-Privilégier des captures Android réelles. Si seul un navigateur est disponible, préparer des aperçus authentiques du jeu Web/TWA en viewport mobile, les nommer explicitement « aperçu navigateur mobile, contrôle Android restant », et ne pas les certifier comme captures Android. L'environnement de préparation du kit n'avait pas adb ; aucun appareil Android connecté n'a été vérifié.
-
-Format cible : 1080×1920, PNG opaque ou JPEG, moins de 8 Mo, grille entièrement visible. Utiliser les accroches et textes alternatifs validés du CSV. Les accroches sont une surcouche éditoriale ; l'interface de jeu reste intacte. Aucune image générée pour remplacer la grille ou l'interface réelle. Conserver pour chaque capture : locale, sujet, URL/parcours, date Europe/Paris, SHA servi, support exact, dimensions et empreinte. Masquer ou éviter tout compte réel, identifiant, notification privée ou information de paiement ; utiliser une démonstration isolée si possible.
-
-## Revue propriétaire obligatoire
-
-Présenter les PNG et une planche comparative DE/IT/PT-BR à Cédric avec la provenance et les éventuels contrôles restants. Sauvegarder les nouveaux visuels dans ses fichiers privés pour la revue, pas dans la branche publique tant qu'ils ne sont pas validés. Les textes sont déjà validés ; les images et la soumission Google Play attendent un accord distinct. L'heure de livraison du jeu ne vaut jamais permission de soumettre les fiches.
-
-Les courriels/push/Stripe/pages légales restent en anglais et certaines pages publiques en français. Les limites gratuites observées sont actives : 15 nouvelles tentatives et 5 rejeux par jour à partir de la quatrième constellation. Premium facultatif, achat unique sans abonnement ; ne pas inventer un prix local ou un nombre de grilles gratuites. Vérifier à nouveau l'offre en lecture avant toute future demande de publication.
+Les anciens champs et le kit ZIP conservent leurs contenus pour traçabilité ; les présentes consignes font autorité pour la suite.

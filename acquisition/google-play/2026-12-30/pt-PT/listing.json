@@ -1,0 +1,26 @@
+{
+  "locale": "pt-PT",
+  "target_country": "PT",
+  "package": "com.nopuna.lumen",
+  "store_listing_language": "Português (Portugal)",
+  "actual_game_language": "Português (Brasil)",
+  "game_locale": "pt",
+  "scope": "Store listing localization only; no pt-PT game catalogue is claimed",
+  "owner_authorized_publication_when_ready": true,
+  "publication_status": "pending_game_release_and_assets",
+  "title": "LUMEN – Jogo de lógica",
+  "short_description": "Resolve desafios de lógica, ilumina constelações e supera o desafio diário",
+  "full_description": "Um céu de puzzles de lógica espera por ti. Coloca os Guardiões, resolve cada tabuleiro com o raciocínio e ilumina as constelações. LUMEN combina desafios de dedução com uma viagem pelas estrelas.\n\nRegras simples, desafios envolventes\nCada linha, cada coluna e cada território colorido deve conter exatamente um Guardião. Dois Guardiões nunca se podem tocar, nem sequer na diagonal. Observa o tabuleiro e descobre as posições corretas, passo a passo.\n\nA tua viagem pelas constelações\n• Aprende as regras com um tutorial interativo.\n• Explora missões, constelações e aventuras ao teu ritmo.\n• Usa pistas e ajudas quando precisares.\n• Conquista emblemas e melhora os teus recordes pessoais.\n• Aceita o desafio diário e compara os resultados nas classificações.\n• Desafia os teus amigos para duelos.\n\nNão precisas de conhecimentos de astronomia. O que conta é a lógica, a observação e a satisfação de resolver cada puzzle.\n\nAcesso gratuito e compras opcionais\nPodes jogar LUMEN gratuitamente e sem publicidade. As aventuras seguintes podem ser desbloqueadas ao obteres os emblemas de mestria necessários. LUMEN Premium é opcional: uma única compra, sem subscrição, que dá acesso a todas as aventuras atualmente disponíveis e elimina os limites diários das missões. Inclui ainda estatísticas avançadas, desafios diários anteriores para treinar e a criação de círculos privados.\n\nNo jogo gratuito, a partir da quarta constelação, tens por dia 15 tentativas em missões ainda não resolvidas e 5 repetições de missões já resolvidas. A partir desse momento, os limites também se aplicam às constelações anteriores. Podes retomar uma partida em curso. O desafio diário, os duelos e o tutorial não contam para estes limites.\n\nO intervalo de 15 minutos entre tentativas na mesma missão mantém-se com Premium. O preço na tua moeda é apresentado antes da compra. É necessária uma conta LUMEN para comprar; as compras podem ser restauradas com a conta original.\n\nIdioma do jogo\nEsta ficha está em português de Portugal. A interface do jogo utiliza português do Brasil. Os nomes e as histórias das constelações, os emails da conta, as notificações e os textos legais mantêm-se em inglês. Algumas páginas associadas estão em francês.",
+  "character_counts": {
+    "title": 22,
+    "short_description": 74,
+    "full_description": 2215
+  },
+  "internal_keyword_notes": [
+    "jogo de lógica",
+    "puzzles",
+    "raciocínio",
+    "constelações",
+    "desafio diário"
+  ]
+}
